@@ -252,3 +252,4 @@ resourceCards.forEach((card) => {
     });
   });
 });
+
